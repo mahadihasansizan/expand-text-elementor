@@ -1,0 +1,44 @@
+.expand-text-wrap [hidden] {
+	display: none !important;
+}
+
+.expand-text-wrap .expand-text-toggle {
+	cursor: pointer;
+	border: none;
+	background: none;
+	padding: 0;
+	text-decoration: underline;
+	font: inherit;
+}
+
+.expand-text-wrap .expand-text-toggle.is-button {
+	text-decoration: none;
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	border: 1px solid transparent;
+	padding: 10px 16px;
+}
+
+.expand-text-wrap .expand-text-toggle:focus-visible {
+	outline: 2px solid currentColor;
+	outline-offset: 2px;
+}
+
+.expand-text-inline {
+	display: inline;
+}
+
+.expand-text-inline .expand-text-excerpt {
+	display: inline;
+}
+
+.expand-text-inline .expand-text-toggle {
+	display: inline;
+	margin-left: 6px;
+	vertical-align: baseline;
+}
+
+.expand-text-toggle-bottom {
+	margin-top: 8px;
+}
