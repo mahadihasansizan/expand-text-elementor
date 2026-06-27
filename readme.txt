@@ -1,5 +1,5 @@
 === Expand Text for Elementor ===
-Contributors: techzu
+Contributors: mahadihasansizan
 Tags: elementor, text, toggle, accordion, content
 Requires at least: 6.5
 Tested up to: 7.0
@@ -8,11 +8,11 @@ Stable tag: 1.0.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
-Elementor widget for expandable text with word or character limits.
+Elementor widget for expandable text with word or character limits by Mahadi Hasan Sizan.
 
 == Description ==
 
-Expand Text for Elementor adds a simple widget for truncating text and letting visitors expand it inline.
+Expand Text for Elementor adds a simple widget for truncating text and letting visitors expand it inline, maintained by Mahadi Hasan Sizan.
 
 Features:
 
